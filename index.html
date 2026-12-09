@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Vishnuram K — Software Engineer</title>
+<title>Vishnuram K — Software Developer</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet"/>
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -134,6 +134,7 @@
   .hero-desc strong { color: var(--text); font-weight: 500; }
   .hero-actions {
     display: flex;
+    flex-wrap: wrap;
     gap: 12px;
     align-items: center;
   }
@@ -473,22 +474,27 @@
   <div class="container">
     <div class="hero-available">Available for new roles</div>
     <h1 class="hero-title">
-      Software Engineer<br>
+      Software Developer<br>
       <span>building systems that scale.</span>
     </h1>
     <p class="hero-desc">
       I design and build <strong>distributed backend systems</strong> using Java, Spring Boot, and modern cloud-native tooling. Currently focused on building scalable, production-grade systems.
     </p>
     <div class="hero-actions">
-      <a href="#projects" class="btn btn-dark">View Projects</a>
-      <a href="https://github.com/vishnuram18" target="_blank" class="btn btn-light">
+      <a href="#projects" class="btn btn-light">View Projects</a>
+      <a href="resume.pdf" download class="btn btn-dark">Download Resume</a>
+      <a href="https://github.com/vishnuram18" target="_blank" rel="noopener" class="btn btn-light">
         GitHub
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+      </a>
+      <a href="https://www.linkedin.com/in/vishnuram-k-3b7224220" target="_blank" rel="noopener" class="btn btn-light">
+        LinkedIn
         <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
       </a>
     </div>
     <div class="hero-stats">
       <div>
-        <div class="stat-value">1yr</div>
+        <div class="stat-value">2 yrs</div>
         <div class="stat-desc">Professional experience</div>
       </div>
       <div>
@@ -497,7 +503,7 @@
       </div>
       <div>
         <div class="stat-value">60%</div>
-        <div class="stat-desc">Query time reduction</div>
+        <div class="stat-desc">Faster report generation</div>
       </div>
       <div>
         <div class="stat-value">5</div>
@@ -526,11 +532,19 @@
       </div>
       <div class="skill-row">
         <div class="skill-category">Databases</div>
-        <div class="skill-items">MySQL, SQL Server, SQLite, Docker, Docker Compose, Maven</div>
+        <div class="skill-items">MySQL, SQL Server, SQLite</div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-category">Security</div>
+        <div class="skill-items">Spring Security, JWT, BCrypt, RBAC</div>
       </div>
       <div class="skill-row">
         <div class="skill-category">Observability</div>
-        <div class="skill-items">Zipkin, Micrometer, JWT, BCrypt, Spring Security, RBAC</div>
+        <div class="skill-items">Zipkin, Micrometer Tracing</div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-category">DevOps & Build</div>
+        <div class="skill-items">Docker, Docker Compose, Kubernetes (Minikube), Maven</div>
       </div>
       <div class="skill-row">
         <div class="skill-category">Languages & Tools</div>
@@ -584,19 +598,26 @@
       <div class="project-item reveal">
         <div>
           <div class="project-meta">
-            <span class="project-title">Algopulse</span>
+            <span class="project-title">AlgoPulse</span>
             <span class="project-badge active">In Progress</span>
           </div>
           <p class="project-desc">
-            A realtime database platform built for developers — focused on low-latency data synchronisation, clean developer experience, and scalable backend architecture.
+            A mobile stock-analysis app for NSE retail investors — scans the Nifty 500, scores buy candidates, tracks open positions, and fires target / stop-loss alerts.
           </p>
+          <ul class="project-points">
+            <li>Ranks Nifty 500 stocks with a weighted technical score and attaches <strong>Claude API verdicts</strong> (approve / watch / decline) with reasoning</li>
+            <li><strong>Background position monitor</strong> checks holdings every 15 min during market hours and sends local push alerts on target or drawdown</li>
+            <li>Biometric login, encrypted credential storage, and SQLite caching with Firebase-backed EOD scan results</li>
+          </ul>
           <div class="project-tags">
-            <span class="tag">Java</span>
-            <span class="tag">Spring Boot</span>
-            <span class="tag">Realtime</span>
+            <span class="tag">React Native</span>
+            <span class="tag">Expo</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">Firebase</span>
+            <span class="tag">Claude API</span>
           </div>
         </div>
-        <a href="https://github.com/vishnuram18" target="_blank" class="project-link-btn">
+        <a href="https://github.com/vishnuram18/Algopluse" target="_blank" class="project-link-btn">
           GitHub
           <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
         </a>
@@ -645,9 +666,13 @@
           <div class="exp-date">Feb 2025 – Present</div>
         </div>
         <ul class="exp-points">
-          <li>Built and maintained <strong>Java backend services</strong> for web and mobile applications serving SMEs, integrating SQL Server and SQLite databases</li>
-          <li>Optimised SQL queries for critical business reports — achieved <strong>60% reduction in report generation time</strong> and <strong>25% reduction in DB server load</strong></li>
-          <li>Solved <strong>130+ DSA problems</strong> on LeetCode and GeeksforGeeks across arrays, trees, graphs, and dynamic programming</li>
+          <li>Work on the <strong>backend of enterprise mobile systems</strong> for sales, distribution and warehouse operations across <strong>14+ client projects</strong></li>
+          <li>Own day-to-day work on <strong>SQL Server</strong>, <strong>web-service integration</strong> and the <strong>data-sync layer</strong> between mobile apps and central databases</li>
+          <li>Diagnosed and fixed <strong>production issues</strong>: query timeouts on large tables, <strong>duplicate transactions from retried API calls</strong>, number-series conflicts and sync failures</li>
+          <li>Optimised SQL queries for critical business reports, cutting <strong>report generation time by 60%</strong></li>
+          <li>Deploy fixes to <strong>LIVE databases</strong> safely, with backups, transactional scripts and post-deployment verification</li>
+          <li>Build application features in <strong>JavaScript</strong> and config-driven modules</li>
+          <li>Outside work: build <strong>Java / Spring Boot microservices</strong> (Kafka, Redis, Resilience4j, Docker — see ISAAC) and practise DSA in Java; moving fully into Java backend development</li>
         </ul>
       </div>
     </div>
@@ -686,7 +711,7 @@
       <div class="section-label">Contact</div>
       <h2 class="contact-title">Let's work<br>together.</h2>
       <p class="contact-desc">
-        I'm open to Software Engineer roles at product-focused companies where I can build and scale impactful systems. Feel free to reach out via email or connect on GitHub.
+        I'm open to Software Engineer roles at product-focused companies where I can build and scale impactful systems. Feel free to reach out via email or connect on GitHub or LinkedIn.
       </p>
       <div class="contact-links">
         <a href="mailto:vishnuramkathiravan654@gmail.com" class="btn btn-dark">
@@ -694,6 +719,10 @@
         </a>
         <a href="https://github.com/vishnuram18" target="_blank" class="btn btn-light">
           github.com/vishnuram18
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/vishnuram-k-3b7224220" target="_blank" rel="noopener" class="btn btn-light">
+          LinkedIn
           <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
         </a>
       </div>
